@@ -45,6 +45,12 @@ I like building full stack web applications, i particularly like writing React c
       <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white"/>
     </td>
   </tr>
+  <tr>
+    <td><b>Cloud</b></td>
+    <td>
+      <img src="https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white"/>
+    </td>
+  </tr>
 </table>
 
 ---
