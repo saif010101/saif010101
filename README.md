@@ -1,7 +1,7 @@
 <div align="center">
 
 # Muhammad Saif
-### Full Stack Developer · CS Major
+### Full Stack Development · DevOps · Cloud · CS Major
 
 </div>
 
