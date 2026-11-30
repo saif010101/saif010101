@@ -9,7 +9,7 @@
 
 I am a Computer Science student at **FAST-NUCES**, Peshawar.
 
-I like building full stack web applications, i particularly like writing React code. I am also interested in Machine Learning and i am still learning more about it.
+I like building full stack web applications, working at command line with Linux, handling containers and error logs and understand the computing domain in general.
 
 ## 🔧 Tech Stack
 
